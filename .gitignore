@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+env/
+venv/
+.venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
+
+# Chroma database
+data/knowledge_base/chroma_db/
+data/raw/
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
